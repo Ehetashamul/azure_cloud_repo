@@ -1,16 +1,3 @@
-I'll convert your **Azure draw\.io learning diagram** into structured study notes, keeping the concepts, examples, architecture, and production interview scenarios from your diagram.
-
-I'll organize the notes topic-wise so you can use them for:
-
-- Azure DevOps and Cloud revision.
-- Understanding Azure infrastructure.
-- Production-level troubleshooting.
-- Technical interview preparation.
-
-# **Azure Cloud – Complete Learning Notes**
-
-Source: Azuregrouplearing_2_Nov.drawio
-
 ## **1. Azure account and resource hierarchy**
 
 Azure resources are organized into four main levels:
@@ -1379,46 +1366,4 @@ Use this table for last-minute interview revision.
 | Availability Zone     | Datacenter-level resilience                |
 | Terraform             | Infrastructure as Code                     |
 
-# **18. Recommended learning sequence**
 
-Based on the subjects covered in your diagram, I recommend revising them in this order:
-
-**Your revision tracker**
-
-0/12 completed
-
-Azure hierarchy and Landing Zones
-
-Entra ID, RBAC and Managed Identity
-
-VNet, Subnet and IP addressing
-
-NSG, ASG and UDR
-
-VNet Peering, VPN and ExpressRoute
-
-Azure Firewall, DNAT, SNAT and NAT Gateway
-
-Load Balancer and VMSS
-
-Application Gateway and WAF
-
-Private Endpoint and Private DNS
-
-Key Vault and Storage Account
-
-Azure Monitor and Log Analytics
-
-Terraform and Azure DevOps integration
-
-Reset progress
-
-**My recommendation:** Don't just memorize the definitions. For each Azure service, understand three things:
-
-1. What problem does it solve?
-2. How does traffic or data flow through it?
-3. How would you troubleshoot it in production?
-
-This will help you move from basic Azure knowledge to production-level Azure Cloud and DevOps interview preparation.
-
-You can use these notes as your main revision document.
