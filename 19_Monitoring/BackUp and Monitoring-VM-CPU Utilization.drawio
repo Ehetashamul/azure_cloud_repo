@@ -1,0 +1,248 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="gVXULvDkMlkWS9Bdw-n4">
+    <mxGraphModel dx="2152" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xfcr11JcJ67W05EZHaou-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="" vertex="1">
+          <mxGeometry height="440" width="430" x="-410" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="" vertex="1">
+          <mxGeometry height="140" width="350" x="-369" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-4" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#82b366;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#d5e8d4;" value="&lt;b&gt;Back Up&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="210" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-6" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-3" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Recovery Service Vault in same region&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="170" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-8" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-5" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Configure Backup&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="180" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-10" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Select Services for backup and then click on backup&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="290" x="115" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-12" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-9" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;New Window pe select policy type stanadard or enhanced&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="255" x="132.5" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-11" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&#xa;&lt;b style=&quot;forced-color-adjust: none; color: rgb(27, 31, 36); font-family: Helvetica; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(241, 243, 244); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;configure backup-policy&lt;/b&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="240" x="140" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-16" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/ResourceGroup.svg;points=[[0.499,0,0],[0.5,1,0],[0.003,0.502,0],[0.998,0.5,0],[0.967,0.11,0],[0.967,0.89,0],[0.033,0.89,0],[0.03,0.113,0]];labelPerimeter=1;" value="&lt;b&gt;backup-rg&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="50" x="-430" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-20" parent="1" style="shape=mxgraph.ibm.box;iconColor=#ffffff;prType=subnet;fontStyle=0;verticalAlign=top;align=left;spacingLeft=32;spacingTop=4;fillColor=#E6F0E2;rounded=0;whiteSpace=wrap;html=1;strokeColor=#00882B;strokeWidth=1;dashed=0;container=1;spacing=-4;collapsible=0;expand=0;recursiveResize=0;" value="&lt;b&gt;backup-vnet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="350" x="-370" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-22" parent="xfcr11JcJ67W05EZHaou-20" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" value="Backup-subnet" vertex="1">
+          <mxGeometry height="180" width="255" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-23" parent="xfcr11JcJ67W05EZHaou-20" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="&lt;b&gt;backup-vm&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.75" width="100" x="121" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-24" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Backup.svg;points=[[0.5,0.095,0],[0.411,0.991,0],[0.107,0.5,0],[1,0.452,0],[0.827,0.057,0],[0.757,0.946,0],[0.068,0.949,0],[0.323,0.122,0]];labelPerimeter=1;" value="&lt;b&gt;recover Service Vault&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="50" x="-380" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-26" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#232F3E;fillColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.vault;labelPerimeter=1;" value="&lt;b&gt;Vault&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="-280" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-29" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1007.5" y="90" />
+              <mxPoint x="880" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#d79b00;strokeWidth=1;fontSize=13;fillColor=#ffe6cc;" value="&lt;b&gt;Minitoring&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="125" x="945" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-33" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-28" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;1. Create a linux VM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="800" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-30" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;2. Create Log Analytics Work Space&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="1050" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-31" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.543;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1007.5" y="90" />
+              <mxPoint x="1145" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-35" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-32" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;3. On VM - Monitoring - Insights, enable/configure and save&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="175" x="800" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-37" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-39" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-34" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;VM Settings - Extentions + application&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="800" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-36" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;AzureMonitorLinuxAgent&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;should be enabled&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="69" width="160" x="607.5" y="250.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-44" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-38" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-42">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="380" />
+              <mxPoint x="958" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-45" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-38" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="881" y="380" />
+              <mxPoint x="825" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-38" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Search Monitor in Azure and Create Data Collection rule in settings&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="767.5" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-40" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Linux Syslog&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="750" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-42" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Performance Counters&lt;br&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="907.5" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Rule 1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="770" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Rule 2&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="927.5" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-57" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Run KQL Query on Log Analytics Workspace -- Logs&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1120" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-52" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&#xa;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;Perf&#xa;| where TimeGenerated &amp;gt; ago(1h)&#xa;| where Computer contains &quot;backup-vm&quot;&#xa;| summarize AvgCPU = avg(CounterValue)&#xa;    by CounterName, bin(TimeGenerated, 5m)&#xa;| order by TimeGenerated desc&lt;/code&gt;&lt;/pre&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="107.5" width="330" x="1300" y="156.25" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-56" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-48">
+          <mxGeometry relative="1" x="-0.0562" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="540" />
+              <mxPoint x="1100" y="210" />
+            </Array>
+            <mxPoint x="1100" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-55" parent="1" style="shape=mxgraph.arrows.arrow_down;html=1;verticalLabelPosition=top;verticalAlign=bottom;strokeWidth=2;strokeColor=#b85450;labelPerimeter=1;labelPosition=center;align=center;fillColor=#f8cecc;" value="&lt;b&gt;Next&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50.5" width="35" x="872.5" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-62" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-58" parent="1" style="sketch=0;outlineConnect=0;fontColor=#FF3333;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.alert;labelPerimeter=1;" value="&lt;b&gt;Alert&lt;/b&gt;" vertex="1">
+          <mxGeometry height="69" width="78" x="1285" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="&lt;b&gt;Alert Set&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="108" x="1270" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-64" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-61" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-63" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Go to VM - Monitoring&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="1264" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-66" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-65" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-63" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Click on Alerts&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="133.5" x="1257.25" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-68" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-67" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1324" y="635" />
+              <mxPoint x="1325" y="635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-65" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Create - Alert rule&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="154.25" x="1246.88" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-70" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-67" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-69" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1325" y="770" />
+              <mxPoint x="1324" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-67" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Select Scope -VM&lt;/b&gt;&lt;div&gt;&lt;b&gt;Set Condition&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Signal Name- Percentage CPU&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Alert Logic - Static, Average, Greater Than, 2 or 3.&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;When to Evaluate - 1min, 5min&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="310" x="1170" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-72" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-69" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-71" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-69" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Action group if NA, then create&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="1236.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-71" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Email, Mobile No&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="1002" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-83" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-73" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="xfcr11JcJ67W05EZHaou-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Perf&#xd;&#xa;| where TimeGenerated &gt;= ago(24h)&#xd;&#xa;| where Computer contains &quot;backup-vm&quot;&#xd;&#xa;| where ObjectName == &quot;Processor&quot;&#xd;&#xa;| where CounterName == &quot;% Processor Time&quot;&#xd;&#xa;| summarize AvgCPU = round(avg(CounterValue), 2)&#xd;&#xa;    by bin(TimeGenerated, 5m)&#xd;&#xa;| order by TimeGenerated asc&#xd;&#xa;| render timechart" vertex="1">
+          <mxGeometry height="150" width="310" x="1290" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-80" edge="1" parent="1" source="xfcr11JcJ67W05EZHaou-78" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=2.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=1;" target="xfcr11JcJ67W05EZHaou-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;b&gt;Run KQL Query on Log Analytics Workspace -- Logs&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1070" y="955" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-81" parent="1" style="shape=mxgraph.arrows.arrow_down;html=1;verticalLabelPosition=top;verticalAlign=bottom;strokeWidth=2;strokeColor=#b85450;labelPerimeter=1;labelPosition=center;align=center;fillColor=#f8cecc;" value="&lt;b&gt;Next&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50.5" width="35" x="1235" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-82" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;div&gt;Perf&lt;/div&gt;&lt;div&gt;| where TimeGenerated &amp;gt;= ago(24h)&lt;/div&gt;&lt;div&gt;| where Computer contains &quot;backup-vm&quot;&lt;/div&gt;&lt;div&gt;| where ObjectName == &quot;Processor&quot;&lt;/div&gt;&lt;div&gt;| where CounterName == &quot;% Processor Time&quot;&lt;/div&gt;&lt;div&gt;| summarize&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; AverageCPU = round(avg(CounterValue), 2),&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; MaximumCPU = round(max(CounterValue), 2),&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; MinimumCPU = round(min(CounterValue), 2)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; by bin(TimeGenerated, 5m)&lt;/div&gt;&lt;div&gt;| order by TimeGenerated asc&lt;/div&gt;&lt;div&gt;| render timechart&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="430" x="1230" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-90" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#82b366;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=0;fontSize=13;labelBorderColor=none;" value="&#xa;&lt;ol start=&quot;1&quot;&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Virtual Machine&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Install/enable AMA and verify VM Insights.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Data Collection Rule&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Select VM → Performance Counters → Destination.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Configure Log Analytics Workspace&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Verify Perf table and query data.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Verify Azure Monitor Metrics&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Select VM → Percentage CPU → Graph.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Action Group&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Configure Email/SMS receiver.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Alert Rule&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Set CPU threshold to 4% and attach Action Group.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Test Email Notification&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="385" width="377.5" x="550" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-91" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);" value="&lt;p&gt;&lt;span&gt;1. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Virtual Machine:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Create a virtual computer in Azure to run applications and workloads.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;2. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Data Collection Rule:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Define what data to collect from the VM and how frequently to collect it.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;3. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Log Analytics Workspace:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Store and analyze the collected monitoring data.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;4. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Azure Monitor Metrics:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Monitor VM performance, such as CPU, memory, and disk usage through graphs.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;5. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Action Group:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Configure who should receive email or SMS notifications when an alert is triggered.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;6. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Create Alert Rule:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Set a condition to trigger an alert when CPU utilization exceeds 4%.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;7. &lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Test Email Notification:&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt; Generate CPU load and verify that the alert is triggered and an email notification is received.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;VM Insights:&lt;/strong&gt; Provides performance monitoring and visualization.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Azure Monitor Agent (AMA):&lt;/strong&gt; Collects performance data and logs from the VM.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Data Collection Rule (DCR):&lt;/strong&gt; Defines what data AMA collects and where to send it.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="360" width="650" x="510" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="xfcr11JcJ67W05EZHaou-92" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);" value="&lt;h2&gt;&lt;span&gt;&lt;strong&gt;1. Extensions kya hoti hain?&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;Extensions are small software components that run inside or interact with the VM to perform specific tasks.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Examples:&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;&lt;p&gt;&lt;span&gt;Extension&lt;/span&gt;&lt;/p&gt;&lt;/th&gt;&lt;th&gt;&lt;p&gt;&lt;span&gt;Purpose&lt;/span&gt;&lt;/p&gt;&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;Azure Monitor Agent (AMA)&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;VM se performance data aur logs collect karta hai&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;Azure Network Watcher Agent&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;Network monitoring aur troubleshooting mein help karta hai&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;Custom Script Extension&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;VM par PowerShell/Bash scripts execute karta hai&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;Dependency Agent&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;VM Insights mein process and dependency mapping support karta hai&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="430" width="560" x="510" y="1370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
